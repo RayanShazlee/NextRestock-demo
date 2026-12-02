@@ -1,6 +1,6 @@
 # NextRestock demo
 
-NextRestock helps a neighbourhood grocery shop keep track of what is on the shelf, what is in the godown, and what happened to cash after a sale. Open this repository’s **Deployments → github-pages → View deployment** to try it. On the landing screen choose **Try the shampoo example**. The example opens without an account.
+NextRestock helps a neighbourhood grocery shop keep track of what is on the shelf, what is in the godown, and what happened to cash after a sale. Start with [the shampoo walkthrough](https://nextrestock-demo.regaldelta2.chatgpt.site/#example/today), or [open the live demo](https://nextrestock-demo.regaldelta2.chatgpt.site/) to explore the counter. The examples open without an account.
 
 ## A three-minute shopkeeper walkthrough
 
@@ -11,8 +11,8 @@ NextRestock helps a neighbourhood grocery shop keep track of what is on the shel
 | Sell two bottles at ₹70 each | The saved practice bill shows ₹140 collected and ₹100 cost of goods sold, leaving ₹40 gross margin before other expenses. One bottle remains on the shelf and six in the godown. |
 | Review the next delivery | Five more sales are expected. The seven remaining bottles cover them, so the shopkeeper can refill from the godown and hold the supplier order. |
 
-For a second example, open **Forecast demo**. Choose a product and compare the 3-day and 7-day sales forecasts with the dated bills behind them. The demo uses simulated grocery-shop data. A separate browser profile gives another interviewer fresh practice stock.
+For a second example, open [Forecast demo](https://nextrestock-demo.regaldelta2.chatgpt.site/#showcase/forecast). Choose a product and compare the 3-day and 7-day sales forecasts with the dated bills behind them. The demo uses simulated grocery-shop data. A separate browser profile gives another interviewer fresh practice stock.
 
 ## Hosting and privacy
 
-This repository contains the NextRestock 1.16.1 browser distribution in `docs/`, including the JavaScript, fonts and offline Python runtime delivered to each visitor. Each browser keeps its own shop data. The full development repository is private. GitHub Pages serves `main` and the `/docs` folder. The repository owner can see the current deployment URL under **Settings → Pages**.
+This repository contains the NextRestock 1.16.1 browser distribution in `docs/`, including the JavaScript, fonts and offline Python runtime delivered to each visitor. Each browser keeps its own shop data. The full development repository is private. GitHub Pages is an alternative host. To enable it, choose **Settings → Pages → Deploy from a branch**, select `main` and `/docs`, then save. After deployment, choose **Visit site** for the Pages URL.

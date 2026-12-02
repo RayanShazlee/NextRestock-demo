@@ -1,0 +1,17 @@
+[
+  "vendor/NOTICE.txt",
+  "vendor/bundle-lock.json",
+  "vendor/hashlib-1.0.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+  "vendor/licenses/Emscripten.txt",
+  "vendor/licenses/OpenSSL.txt",
+  "vendor/licenses/Pyodide.txt",
+  "vendor/licenses/Python.txt",
+  "vendor/openssl-1.1.1w.zip",
+  "vendor/pyodide-lock.json",
+  "vendor/pyodide.asm.js",
+  "vendor/pyodide.asm.wasm",
+  "vendor/pyodide.js",
+  "vendor/python_stdlib.zip",
+  "vendor/sqlite3-1.0.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+  "vendor/tzdata-2024.1-py2.py3-none-any.whl"
+]

@@ -1,0 +1,396 @@
+/* Shop counter script subsets. Each family uses the same two weight bands. */
+@font-face {
+  font-family: "Namma Devanagari";
+  src: url("./noto-devanagari-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-devanagari-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-devanagari-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F;
+}
+
+@font-face {
+  font-family: "Namma Devanagari";
+  src: url("./noto-devanagari-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-devanagari-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-devanagari-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0900-097F;
+}
+
+@font-face {
+  font-family: "Namma Kannada";
+  src: url("./noto-kannada-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C80-0CFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-kannada-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C80-0CFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-kannada-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C80-0CFF;
+}
+
+@font-face {
+  font-family: "Namma Kannada";
+  src: url("./noto-kannada-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C80-0CFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-kannada-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C80-0CFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-kannada-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C80-0CFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-bengali-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-bengali-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-bengali-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-bengali-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-gurmukhi-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A00-0A7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-gurmukhi-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A00-0A7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-gurmukhi-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A00-0A7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-gurmukhi-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A00-0A7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-gujarati-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A80-0AFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-gujarati-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A80-0AFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-gujarati-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A80-0AFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-gujarati-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0A80-0AFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-odia-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B00-0B7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-odia-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B00-0B7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-odia-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B00-0B7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-odia-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B00-0B7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-tamil-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B80-0BFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-tamil-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B80-0BFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-tamil-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B80-0BFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-tamil-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0B80-0BFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-telugu-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C00-0C7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-telugu-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C00-0C7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-telugu-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C00-0C7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-telugu-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0C00-0C7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-malayalam-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0D00-0D7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-malayalam-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0D00-0D7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-malayalam-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0D00-0D7F;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-malayalam-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0D00-0D7F;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-arabic-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-arabic-regular.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./noto-arabic-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./noto-arabic-bold.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}

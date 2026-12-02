@@ -1,0 +1,38 @@
+@import url("./script-faces.css");
+
+/* Keep weight bands identical across the Latin and script subsets. */
+@font-face {
+  font-family: "DM Sans";
+  src: url("./dm-sans.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-05FF, U+1E00-1EFF, U+2000-206F, U+2070-22FF, U+25A0-26FF, U+FB00-FB06, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./dm-sans.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-05FF, U+1E00-1EFF, U+2000-206F, U+2070-22FF, U+25A0-26FF, U+FB00-FB06, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./bricolage-grotesque.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-05FF, U+1E00-1EFF, U+2000-206F, U+2070-22FF, U+25A0-26FF, U+FB00-FB06, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./bricolage-grotesque.woff2") format("woff2");
+  font-weight: 550 1000;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-05FF, U+1E00-1EFF, U+2000-206F, U+2070-22FF, U+25A0-26FF, U+FB00-FB06, U+FEFF, U+FFFD;
+}

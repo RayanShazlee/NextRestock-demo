@@ -1,0 +1,323 @@
+#buyReview {
+  max-width: 46rem;
+  margin: 0 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.br-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 1.1rem;
+}
+.br-nav button {
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: #36523e;
+  padding: 0.4rem 0.85rem;
+}
+.br-heading > p {
+  color: #526758;
+  font-size: 0.88rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 0.2rem 0 0.6rem;
+}
+.br-identity {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.br-identity img {
+  flex: none;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 1px solid #d8decd;
+  background: #eceee2;
+}
+.br-identity h1 {
+  font:
+    750 clamp(1.65rem, 5vw, 2.5rem) / 1.1 "Bricolage Grotesque",
+    sans-serif;
+  margin: 0 0 0.25rem;
+}
+.br-identity span {
+  color: #586758;
+  font-size: 0.9rem;
+}
+.br-coverage {
+  margin: 1.2rem 0;
+  background: #edf2e5;
+  border: 1px solid #cad7c3;
+  border-radius: 18px;
+  padding: clamp(0.88rem, 2.5vw, 1.5rem);
+  color: #173c2d;
+}
+.br-coverage figcaption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #c6d5bd;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+.br-coverage figcaption strong,
+.br-coverage figcaption span {
+  display: block;
+}
+.br-coverage figcaption strong {
+  font:
+    760 clamp(1.55rem, 5vw, 2rem) / 1.1 "Bricolage Grotesque",
+    sans-serif;
+}
+.br-coverage figcaption span,
+.br-coverage figcaption small {
+  font-size: 0.82rem;
+  color: #4d6453;
+}
+.br-timing {
+  display: grid;
+  gap: 0.2rem;
+  text-align: right;
+}
+.br-cover-row {
+  display: grid;
+  grid-template-columns: 6.2rem minmax(48px, 1fr) minmax(2ch, auto);
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9rem;
+}
+.br-cover-row b {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.br-marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  align-items: center;
+}
+.br-marks img {
+  object-fit: contain;
+  width: 18px;
+  height: 26px;
+}
+.br-cover-row[data-cover="incoming"] img {
+  background: #d4e9ec;
+  border-radius: 3px;
+  outline: 1px solid #659397;
+}
+.br-cover-row[data-cover="short"] img {
+  opacity: 0.68;
+  filter: grayscale(1);
+  outline: 1px dashed #9e4d2f;
+  border-radius: 3px;
+}
+.br-marks svg {
+  height: 8px;
+  width: 100%;
+}
+.br-track {
+  fill: #cfdac7;
+}
+.br-fill {
+  fill: #2f6e53;
+}
+[data-cover="incoming"] .br-fill {
+  fill: #43809a;
+}
+[data-cover="short"] .br-fill {
+  fill: #bf613a;
+}
+.br-order h2 {
+  font-size: 1.3rem;
+  margin: 0 0 0.5rem;
+}
+.br-order p {
+  margin: 0.4rem 0;
+}
+.br-order .br-decision {
+  font-weight: 650;
+}
+.br-order input {
+  max-width: 12rem;
+  min-height: 44px;
+}
+.br-order form {
+  margin-top: 1rem;
+}
+.br-quote {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-block: 0.35rem;
+}
+.br-quote small,
+.br-budget small {
+  color: #516454;
+  display: block;
+}
+.br-quote strong,
+.br-budget strong {
+  display: block;
+  font:
+    720 1.4rem/1.3 "Bricolage Grotesque",
+    sans-serif;
+}
+.br-budget {
+  border: 1px solid #d6ddcf;
+  border-radius: 10px;
+  background: #f6f8f0;
+  padding: 0.7rem 0.85rem;
+  margin: 0.3rem 0;
+}
+.br-budget p {
+  font-size: 0.87rem;
+}
+.br-basis {
+  margin: 1rem 0;
+  color: #4a5c50;
+}
+.br-basis summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 0.5rem 0;
+}
+.br-order button {
+  min-height: 48px;
+}
+@media (max-width: 460px) {
+  .br-identity img {
+    width: 64px;
+    height: 64px;
+  }
+  .br-cover-row {
+    grid-template-columns: 4.9rem minmax(50px, 1fr) minmax(2ch, auto);
+    gap: 6px;
+  }
+  .br-nav {
+    margin-bottom: 0.7rem;
+  }
+}
+.br-stepper {
+  display: inline-grid;
+  grid-template-columns: 48px minmax(3rem, 4.75rem) 48px;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+  gap: 6px;
+}
+.br-stepper button,
+.br-stepper input {
+  height: 46px;
+  min-height: 46px;
+}
+.br-stepper button {
+  display: grid;
+  place-content: center;
+  font:
+    bold 1.35rem/1 "DM Sans",
+    sans-serif;
+  background: #edf4e9;
+  color: #24573f;
+  padding: 0;
+}
+.br-stepper input {
+  text-align: center;
+  width: 100%;
+  padding: 0 0.15rem;
+  appearance: textfield;
+}
+.br-stepper input::-webkit-inner-spin-button,
+.br-stepper input::-webkit-outer-spin-button {
+  appearance: none;
+}
+.br-changed {
+  color: #72431e;
+  background: #fbefdb;
+  border-radius: 8px;
+  padding: 0.65rem;
+}
+@media (max-width: 600px) {
+  .br-order .br-budget strong {
+    display: inline;
+    margin-left: 0.4rem;
+    font-size: 1rem;
+  }
+  .br-order .br-budget small {
+    display: inline;
+  }
+  .br-order .br-budget p {
+    margin: 3px 0 0;
+  }
+  .br-order form {
+    gap: 6px;
+  }
+  .br-coverage {
+    margin: 0.85rem 0;
+  }
+  .br-order .br-quote {
+    margin: 0.2rem 0;
+  }
+}
+
+/* Purchasing screens keep the same labelled controls in every language. */
+.buying-tabs.view-tabs {
+  width: fit-content;
+  max-width: 100%;
+  display: inline-grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  overflow: visible;
+}
+.buying-tabs button {
+  min-width: 0;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.48rem;
+  line-height: 1.25;
+  color: #365441;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.buy-icon-label, .buy-section-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.buy-icon-label { justify-content: center; vertical-align: middle; }
+.buying-tabs svg, .buy-icon-label svg, .buy-section-icon { flex: none; }
+.buy-section-heading { display: flex; gap: 0.65rem; }
+.buy-section-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.65rem;
+  background: #e6eedf;
+  color: #28573b;
+}
+@media (max-width: 600px) {
+  .buying-tabs.view-tabs { width: 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.2rem), 1fr)); }
+  .buying-tabs button { flex-direction: column; gap: .28rem; padding: .5rem .2rem; }
+}
+@media (forced-colors: active) {
+  .buying-tabs button[aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -3px; }
+}
+
+.buy-count-prompt {
+  display:grid;gap:.45rem;margin-block:.65rem;padding:.85rem 1rem;
+  color:var(--ink,#20382a);background:#f7f4df;border:1px solid #d3ceac;border-radius:.65rem;
+}
+.buy-count-prompt strong,.buy-count-prompt div {overflow-wrap:anywhere}
+.buy-count-prompt [data-buy-count] {display:inline-flex;align-items:center;gap:.4rem}

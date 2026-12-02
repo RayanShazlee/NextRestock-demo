@@ -1,0 +1,285 @@
+.nm-feed .wx-card {
+  border: 1px solid #d8d7bd;
+  background: #fffdf4;
+  border-radius: 13px;
+  overflow: hidden;
+  margin: 0 0 12px;
+  color: #273d2d;
+}
+.nm-feed .wx-card button,
+.nm-feed .wx-card summary {
+  touch-action: manipulation;
+}
+.nm-feed .wx-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 12px;
+  min-height: 42px;
+  border: none;
+  background: #f4f0dc;
+  color: #354330;
+  text-align: left;
+  font-family: inherit;
+  border-radius: 0;
+}
+.nm-feed .wx-toggle b {
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+.nm-feed .wx-toggle > span:not(.wx-mark) {
+  margin-left: auto;
+  font-size: 0.76rem;
+  line-height: 1.22;
+  font-weight: 550;
+  text-align: right;
+}
+.nm-feed .wx-toggle > svg {
+  width: 13px;
+  height: 13px;
+}
+.nm-feed .wx-toggle[aria-expanded="true"] > svg {
+  transform: rotate(180deg);
+}
+.nm-feed .wx-mark {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eadc9d;
+  color: #3e4b28;
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+.nm-feed .wx-mark svg {
+  width: 16px;
+  height: 16px;
+}
+.nm-feed #wxBody:not([hidden]) {
+  padding: clamp(12px, 3vw, 19px);
+  display: grid;
+  gap: 9px;
+}
+.nm-feed .wx-picker {
+  display: grid;
+  gap: 9px;
+}
+.nm-feed .wx-card p,
+.nm-feed .wx-card small,
+.nm-feed .wx-card label {
+  color: #4e5b4f;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+.nm-feed .wx-card label {
+  font-weight: 650;
+}
+.nm-feed #wxBody button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: fit-content;
+  background: #fffcf1;
+  color: #294735;
+  border: 1px solid #c9cfb2;
+  border-radius: 9px;
+  min-height: 40px;
+  padding: 7px 12px;
+  font-size: 0.84rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.nm-feed #wxBody button svg {
+  width: 15px;
+  height: 15px;
+}
+.nm-feed #wxBody [data-weather-geo],
+.nm-feed #wxBody [data-weather-check] {
+  background: #224d39;
+  color: white;
+  border-color: #224d39;
+}
+.nm-feed .wx-city {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: end;
+}
+.nm-feed .wx-city label {
+  flex: 1 1 145px;
+  min-width: 0;
+}
+.nm-feed .wx-card select,
+.nm-feed .wx-card input {
+  font: inherit;
+  background: #fffef9;
+}
+.nm-feed .wx-card details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.nm-feed .wx-card summary {
+  cursor: pointer;
+  min-height: 38px;
+  padding: 6px 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #36553d;
+}
+.nm-feed .wx-coordinates,
+.nm-feed .wx-report {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.nm-feed .wx-coordinates label {
+  min-width: 0;
+}
+.nm-feed .wx-coordinates {
+  margin: 4px 0 8px;
+}
+.nm-feed .wx-report {
+  background: #eef0d9;
+  border-radius: 12px;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.35fr);
+  padding: 14px;
+  align-items: center;
+}
+.nm-feed .wx-report strong {
+  display: block;
+  font:
+    700 clamp(1.75rem, 5vw, 3rem)/1 "Bricolage Grotesque",
+    sans-serif;
+  letter-spacing: -0.07em;
+  color: #324831;
+}
+.nm-feed .wx-report p,
+.nm-feed .wx-report b {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #3f553c;
+}
+.nm-feed .wx-report small {
+  display: block;
+  font-size: 0.71rem;
+  color: #4a5845;
+}
+.nm-feed .wx-buttons {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.nm-feed #wxBody .wx-buttons button {
+  font-size: 0.77rem;
+  min-height: 37px;
+  padding: 5px 8px;
+}
+.nm-feed .wx-status {
+  font-size: 0.84rem;
+  color: #2d5139;
+}
+.nm-feed .wx-status:empty {
+  display: none;
+}
+.nm-feed .wx-status[data-error],
+.nm-feed .wx-note {
+  color: #803c20;
+}
+.nm-feed .wx-tips {
+  display: grid;
+  gap: 6px;
+}
+.nm-feed .wx-tips h3 {
+  font-size: 1.4rem;
+  letter-spacing: -0.045em;
+  color: #263d2f;
+}
+.nm-feed .wx-tips .wx-caption,
+.nm-feed .wx-card .wx-credit {
+  font-size: 0.75rem;
+  color: #566451;
+}
+.nm-feed .wx-credit a {
+  color: #385839;
+  text-underline-offset: 0.15em;
+}
+.nm-feed .wx-card .wx-idea {
+  border-top: 1px solid #dddcc6;
+  padding: 5px 0;
+}
+.nm-feed .wx-idea summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  padding: 4px 0;
+}
+.nm-feed .wx-idea summary::-webkit-details-marker {
+  display: none;
+}
+.nm-feed .wx-idea summary svg {
+  width: 15px;
+  height: 15px;
+}
+.nm-feed .wx-idea[open] > summary svg {
+  transform: rotate(180deg);
+}
+.nm-feed .wx-match {
+  padding: 9px 0 3px;
+}
+.nm-feed .wx-match p,
+.nm-feed .wx-idea > p {
+  margin: 1px 0 5px;
+}
+.nm-feed .wx-history {
+  border-left: 2px solid #cfdbbc;
+  padding-left: 8px;
+  margin: 7px 0;
+}
+.nm-feed .wx-history p {
+  font-size: 0.77rem;
+}
+@media (max-width: 370px) {
+  .nm-feed .wx-toggle {
+    padding: 6px 8px;
+    gap: 5px;
+  }
+  .nm-feed .wx-toggle > span:not(.wx-mark) {
+    font-size: 0.68rem;
+  }
+}
+.nm-feed .wx-place {
+  display: grid;
+  gap: .55rem;
+  min-width: 0;
+  padding-block-end: .8rem;
+  border-block-end: 1px solid #d4d8c2;
+}
+.nm-feed .wx-place h3 {
+  margin: 0;
+  color: #294735;
+  font-size: 1rem;
+}
+.nm-feed .wx-place p { margin: 0; }
+.nm-feed .wx-place [hidden] { display: none !important; }
+.nm-feed .wx-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.nm-feed .wx-online { display: grid; gap: .45rem; }
+.nm-feed #wxBody .wx-place button { min-height: 44px; }
+.nm-feed #wxBody [data-weather-online] {
+  border-color: #224d39;
+  color: #fff;
+  background: #224d39;
+}
+.nm-feed #wxBody .wx-place button:disabled { opacity: .65; }
+.nm-feed .wx-place .wx-area {
+  font-weight: 700;
+  color: #294735;
+  font-variant-numeric: tabular-nums;
+}
+.nm-feed [data-weather-reading] { display: grid; gap: .45rem; }
+.nm-feed [data-weather-reading]:empty { display: none; }

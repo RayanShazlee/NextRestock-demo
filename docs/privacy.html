@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Privacy policy · NextRestock</title>
+  <link rel="stylesheet" href="./fonts/type.css">
+  <style>
+    :root{color:#203b32;background:#faf9f4;font-family:"DM Sans",system-ui,sans-serif;line-height:1.6}
+    *{box-sizing:border-box}body{margin:0}main{max-width:45rem;margin:auto;padding:1.1rem clamp(1rem,5vw,2rem) 3rem}
+    h1,h2{font-family:"Bricolage Grotesque","DM Sans",sans-serif;letter-spacing:-.025em;overflow-wrap:anywhere}
+    h1{font-size:clamp(1.9rem,7vw,2.65rem);line-height:1.1}h2{font-size:1.2rem;line-height:1.2;margin:1.7rem 0 .4rem}p{margin:.45rem 0}
+    a{color:#185740;text-underline-offset:.18em;overflow-wrap:anywhere}nav{margin:.35rem 0 1.6rem}
+    nav a{display:inline-flex;align-items:center;min-height:44px}footer{border-top:1px solid #cdd7cb;margin-top:2rem;padding-top:.7rem}
+    a:focus-visible{outline:3px solid #185740;outline-offset:.15rem}
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Shop navigation"><a href="./index.html">Back to NextRestock</a></nav>
+  <h1>NextRestock privacy policy</h1>
+  <div id="publisher-details"></div>
+  <h2>Your standalone shop</h2>
+  <p>The live local shop stores its owner's and managers' usernames, roles, enabled status and salted password verifiers. It also stores verification information for local sessions and the owner recovery code. These let the counter check a password, reset access or disable a manager without contacting a publisher or identity provider. The owner keeps the recovery code. Separate standalone installations have separate accounts. Multiple browsers using one shop Mac sign in to that Mac.</p>
+<p>Portable shop JSON backups include business records and can include owner financial settings. Local account credentials, sessions and recovery codes are excluded. Protect the device, the recovery code and each unencrypted export. Restoring business records preserves the login accounts already set up at the destination.</p>
+  <p>NextRestock keeps the standalone shop on this device. It stores the products, counts, prices, cash settings, bills, returns, supplier orders, delivery details and other shop records you enter. Free-text names and references are part of those records. The app uses the records to update stock, cash and sales reports.</p>
+  <p>The standalone counter has no publisher account and sends no shop records to the publisher. It contains no advertising or analytics SDKs.</p>
+  <h2>Stock alerts and saved work</h2>
+      <p>For a named sale, the shop stores the customer’s name, mobile number and address when entered, and links the items purchased to that account. For credit (khata), the shop also keeps amounts due, original and revised due dates, reasons for changing them, repayments and balances. The shop uses these records to match purchases and payments to the right customer. The book can also hold supplier invoices and transfer references, scale prefixes, staff stock counts and requests for sold-out products. Optional GST invoices hold the seller’s registered name, address and GSTIN, the invoice number, goods classification and tax amounts. These records stay in the chosen shop and its backups. When you print or save a receipt, the selected printer or file destination receives the customer and shop names, payment and pricing breakdown, outstanding amount, due dates and GST seller details that appear on that receipt.</p>
+      <p>Your shop can store product thresholds, alert status, saved forecasts, supplier follow-ups and till counts. The cashier’s device can also keep unfinished and held baskets for that till. Use a trusted counter device and its screen lock.</p>
+      <p>If you enable device notifications, Android can display product names and stock messages in its notification tray. The standalone Android app keeps a short list of unresolved alerts on the device to schedule a local reminder, including after a restart. Its reminder uses the last checked shop figures. Opening the alert checks the shop again. A compatible browser can show stock messages while the counter is open. Operating-system notifications can show stock information. Purchase costs, margins and drawer balances are excluded. Your device controls what appears on the lock screen. You can switch device notifications off in the alert centre or the device settings.</p>
+  <p>In the installed iPhone and iPad app, you can turn on notifications for the on-device shop. A local notification can show a product, its stock figures and a chart. iOS controls lock-screen previews. The app keeps preferences and a small record of outstanding alerts on the device. It may schedule a general reminder for the following morning using the most recent shop check. Opening a notification takes you to current stock alerts. The installed counter uses local notifications, without registering for Apple remote push or checking stock in the background. Use the alert centre or device settings to turn them off.</p>
+  <p>In the live shop’s notification settings you can choose <strong>Save a calendar reminder</strong>. The downloaded calendar file contains a generic 15-minute stock review for the following morning at 9 am Bengaluru time. It contains no products, quantities, customer details or shop address. If you import it, the calendar or account you choose receives the event and controls its reminders and sharing. NextRestock does not request access to read or write your calendar.</p>
+  <h2>Local temperature and seasonal suggestions</h2>
+  <p>On every counter, you can enter a temperature you measured and choose <strong>Show stock tips</strong>. This works offline. The installed Android, iPhone and iPad apps and the Mac-hosted counter use manual temperature entry. Seasonal suggestions and sales predictions use the bundled calendar and local shop records.</p>
+  <p>The hosted standalone website also offers two optional steps. <strong>Use my location</strong> asks the browser for one position. The counter rounds latitude and longitude to the nearest 0.1 degree on the device and shows the area for review. Your browser and operating system handle location permission and may use their own location services. This step makes no weather request.</p>
+  <p><strong>Get current temperature</strong> looks up an outdoor temperature estimate. The tab can reuse a current MET Norway forecast for the selected area. When it needs to fetch a forecast, the counter sends only the rounded coordinates directly to MET Norway. The provider receives the request IP address and website origin. The counter omits the referring page address. The counter sends no shop account, products, bills or credentials. There is no NextRestock weather proxy or background tracking. Stock tips are computed on the counter from the temperature and local shop data. Forecast data © <a href="https://www.met.no/en" rel="noreferrer">MET Norway</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a>. <a href="https://docs.api.met.no/doc/TermsOfService.html" rel="noreferrer">MET Norway API terms</a>.</p>
+  <p>The area and weather reading stay in this workspace’s tab memory, outside the shop book and its backups. Reloading the counter drops them. <strong>Clear location</strong> forgets the area and its provider reading. <strong>Clear weather</strong> clears the reading and leaves the area selected. NextRestock requests each forecast with <code>cache: "no-store"</code> so the browser skips its HTTP disk cache. The counter keeps the selected model hours in tab memory. Your browser may remember the location permission. You can revoke it in the site settings.</p>
+  <h2>Scanning a product</h2>
+  <p>Product barcode scanning is optional. The foreground scanner reads the retail label on the device after a cashier chooses it. It uses video without audio. Camera frames and selected barcode photos are not uploaded by the standalone counter. A connected Mac till sends a camera snapshot or image to the selected shop Mac for decoding. You can also enter a code by keyboard or with a USB/Bluetooth keyboard scanner. Saving a product can store its decoded barcode with the retail pack.</p>
+  <h2>Merchant UPI requests and receipts</h2>
+  <p>A customer can receive an itemised unpaid bill before cash or UPI collection. The chosen printer or PDF destination receives the basket or payment request reference, item names and packs, quantities, selling prices, line totals and amount due. After cash collection or owner verification of a UPI credit, the saved payment receipt shows the amount received and may contain the payment reference and recorded returns. Customer documents omit purchase costs and gross margin. Printing does not post a sale.</p>
+  <p>For merchant UPI setup, choose a saved PNG, JPEG or WebP image. On supported iPhones or iPads, the system image picker may also offer to take a photo. That camera option requires your permission. The counter reads the selected QR image on the device. You can type the receiving UPI ID instead. The app stops barcode capture when the scanner closes.</p>
+  <p>If the owner enables UPI, the selected shop keeps its receiving UPI ID and any payee name or merchant category code provided. In the standalone counter, your device reads a selected merchant QR image to fill the payee details. In a Mac-hosted counter, an uploaded QR image goes to the shop’s Mac for decoding. A payment request records the bill items, INR amount and reference. Scanning the QR or opening a UPI app sends the payee details, any merchant category code, INR amount and request reference to that app. The customer checks the recipient and authorizes the transfer with their payment provider. NextRestock does not ask for the payer’s UPI PIN or bank credentials.</p>
+  <p>After checking the merchant’s own receiving account, the owner supplies the credited amount and bank transaction reference. The shop records the confirmation, status and any external refund reference. These payment details follow the selected shop’s storage and backup rules. The merchant’s payment provider and bank handle their own transaction records.</p>
+  <p>When you print a bill or save it as a PDF, your selected print service, printer or file destination receives the customer receipt, including the purchased items, total, payment method, and any printed payment reference or returns. In the installed Android app, choosing Paired thermal printer requests Nearby devices access on Android 12 and later. NextRestock reads previously paired device names and addresses in memory. When you select a printer and tap Send receipt, it sends that receipt directly over Bluetooth. The app does not scan for devices, save the printer address or send it to the publisher. You can revoke Nearby devices in Android app permissions. Keep printouts and saved copies under your control.</p>
+  <p>On iPhone and iPad, choosing Bluetooth receipt printing requests Bluetooth access to discover compatible nearby Bluetooth Low Energy (BLE) printers while the printer chooser is open. The app uses the advertised name and supported printing service to show available printers. You select the recipient and confirm before the saved customer receipt is sent. Printer identifiers and discovery results are used transiently. They are not kept as a list or sent to the publisher. You can revoke access in the device’s Bluetooth privacy settings. AirPrint and PDF use the system print sheet.</p>
+  <p>In compatible browsers, including a browser connected to a Mac-hosted till, you can choose a serial or Bluetooth LE receipt printer. The browser or operating system asks you to select a device and manages its permission. After you confirm, the selected printer receives the saved customer receipt. NextRestock uses device-selection details in memory and does not store printer identifiers or send the receipt to the publisher. Use your browser’s device permissions to revoke access.</p>
+  <h2>Files you choose</h2>
+  <p>In a Mac-hosted shop, Settings can export the live shop to an unencrypted JSON backup or restore a backup into that Mac’s book. When you restore from a connected till, the selected file goes to the Mac host. The app shows the destination and asks for confirmation and the existing owner PIN if one is configured. Mounted volumes, local files and cloud destinations you select are controlled by you and their providers.</p>
+  <p>The app reads files you choose to import and writes exports to destinations you choose. CSV exports and shop backup files are unencrypted. A backup can contain the shop's complete records. If you select a cloud file provider or share an exported file, that destination handles its copy. The Android app uses the system document picker and does not request ongoing access to your files.</p>
+  <h2>Opening a counter on your local network</h2>
+  <p>If you open a Mac-hosted shop on your local network, the browser sends your credentials and shop entries to that Mac. Credentials and records belong to the selected Mac shop. Use a trusted private network. Staff sign in to their permitted role there. An on-device standalone book stays on that device until its owner deliberately exports a copy.</p>
+  <h2>Files and printing on iPhone and iPad</h2>
+  <p>The Files picker lets you choose a CSV or JSON backup to import. For exports, you choose the destination, which can include a cloud storage provider. AirPrint receives the saved customer receipt when you choose to print. You can also use the system print options to share or save a PDF. Android can send a receipt to a compatible, previously paired printer selected by the user.</p>
+  <h2>Keeping and deleting records</h2>
+  <p>The Apple app uses local preferences for the chosen counter mode, language, Mac counter address and local alert state. The standalone shop lives in the app’s persistent WebKit storage. The device’s usual backup and restore settings can affect its data. Android disables automatic app-data backups for the standalone counter. A shop backup you export yourself is separate from either device’s backup settings.</p>
+  <p>On an iPhone or iPad, choose <strong>Delete App</strong> to remove its local shop and WebKit data. Offloading the app keeps its documents and data. Remove any exported copies from the folders or storage providers you chose.</p>
+  <p>Saved records stay on the device between sessions. Use the device's app-storage controls to clear the local shop, or remove the app and its data. Save a backup first if you need to keep a copy. Exports, backups and Mac-hosted records remain in their respective locations until the person who controls them removes them. The publisher cannot retrieve or erase a shop's local records.</p>
+  <h2>Contacting the publisher</h2>
+  <p>If you email the publisher, your email service delivers the address, message and attachments you choose to send. You can use the privacy contact below to ask about a previous message or request its deletion.</p>
+  <footer id="contact-details" hidden></footer>
+</main>
+<script>
+  (async () => {
+    try {
+      const response = await fetch('./publisher.json', {cache:'no-store'});
+      if (!response.ok) return;
+      const settings = await response.json();
+      const text = key => typeof settings[key] === 'string' ? settings[key].trim() : '';
+      const detail = document.getElementById('publisher-details');
+      const footer = document.getElementById('contact-details');
+      function line(parent, message) {
+        const p = document.createElement('p');
+        p.textContent = message;
+        parent.append(p);
+      }
+      if (text('publisherName')) line(detail, 'Published by ' + text('publisherName'));
+      if (text('effectiveDate')) line(detail, 'Effective ' + text('effectiveDate'));
+      if (text('privacyContact')) {
+        line(footer, 'Privacy contact · ' + text('privacyContact'));
+        footer.hidden = false;
+      }
+      if (text('privacyPolicyUrl')) {
+        const url = new URL(text('privacyPolicyUrl'));
+        if (url.protocol !== 'https:' || url.username || url.password) return;
+        const link = document.createElement('a');
+        link.href = url.href;
+        link.textContent = 'Open the published privacy policy';
+        footer.append(link);
+        footer.hidden = false;
+      }
+    } catch {
+      // The bundled policy stays readable without publisher configuration.
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+/* A native picker also works with iOS/Android accessibility and a hardware keyboard. */
+.language-picker {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 44px;
+  border: 1px solid #c8d5c9;
+  border-radius: 50%;
+  background: var(--paper, #fff);
+  color: #164d40;
+}
+.language-picker svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  pointer-events: none;
+}
+.language-picker select {
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.language-picker:focus-within {
+  outline: 3px solid #257957;
+  outline-offset: 2px;
+}
+@media (max-width: 400px) {
+  .bar-tools:has(.language-picker) {
+    gap: 3px;
+  }
+}
+
+.language-name {
+  display: none;
+}
+@media (min-width: 760px) {
+  .language-picker {
+    padding-inline: 12px;
+    border-radius: 24px;
+    gap: 7px;
+  }
+  .language-name {
+    display: inline;
+    font: inherit;
+    font-weight: 600;
+  }
+}
+
+/* Commands follow the reading direction; data entry and technical identifiers retain their own order. */
+html[dir="rtl"] :is(th, td, summary, .nav button, .card, .pos-tile, .pos-basket, .tr-card) {
+  text-align: start;
+}
+html[dir="rtl"] :is(input[type="number"], input[type="date"], input[type="time"], input[type="url"],
+                    input[type="email"], input[inputmode="numeric"], input[inputmode="decimal"],
+                    input[name="upi_id"], input[name="bank_reference"], input[name="reference"],
+                    input[name="sku"], input[name="barcode"], input[name="shop"],
+                    .upi-address, code, kbd) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+html[dir="rtl"] :is(input[type="text"], input[type="search"], textarea) {
+  unicode-bidi: plaintext;
+}
+html[dir="rtl"] :is(.metric strong, .pos-total, .upi-lines strong, .upi-checkout h2, .av-delta strong) {
+  unicode-bidi: isolate;
+}

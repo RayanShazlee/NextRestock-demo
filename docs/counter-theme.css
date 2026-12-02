@@ -1,0 +1,136 @@
+/* A warm shop floor, dark till controls and distinct stock-status colours.
+   Receipt printers use their own monochrome stylesheet. */
+@media screen {
+  :root {
+    --ink: #19362e;
+    --soft: #4c6259;
+    --green: #17543e;
+    --paper: #f6f5eb;
+    --cream: #fffef8;
+    --line: #cfdbce;
+    --lime: #d6ec88;
+    --mint: #e6efdf;
+    --nm-focus: #166185;
+    --nm-urgent: #953628;
+    --nm-attention: #81500e;
+    --nm-info: #285d76;
+    --nm-saved: #215e43;
+    --nm-low-shadow: 0 1px 2px #1d352614, 0 4px 12px #1d352609;
+    --nm-high-shadow: 0 2px 4px #15382418, 0 10px 26px #15382416;
+  }
+  body {
+    background: linear-gradient(145deg,#eaf0e3,transparent 30rem) no-repeat var(--paper);
+  }
+  ::selection { color:#152e23; background:#d4ec8c; }
+  .mast { border-bottom-color:#cbd8c7; box-shadow:0 2px 9px #1d35260c; }
+  .card, .tr-card, .nm-feed .nm-post, .nm-feed .sf-panel {
+    border-color:var(--line); box-shadow:var(--nm-low-shadow);
+  }
+  .card .card { box-shadow:none; }
+  .finance-summary, .nm-feed .nm-overview, .alert-center .av-hero, .pos-basket, dialog[open] {
+    box-shadow:var(--nm-high-shadow);
+  }
+  .practicebar {
+    background:#fff1cf; color:#563e19; border-color:#dfc582;
+  }
+  .practicebar small { color:#654f2e; }
+  .scopebar { color:#224f63; border-color:#aac6cd; }
+  .notice { color:#294e60; background:#edf4f7; border-color:#b2ccd7; }
+  #alert .notice:not(.error) {
+    color:var(--nm-saved); background:#e6f1e4; border-color:#aac8ad;
+    border-inline-start:4px solid var(--nm-saved);
+  }
+  #detailForm button.danger { color:#fff; background:var(--nm-urgent); border-color:var(--nm-urgent); }
+  #detailForm button.danger:hover { background:#762c22; }
+  .notice.error {
+    color:#782e24; background:#fbe9df; border-color:#dba99e;
+    border-inline-start:4px solid var(--nm-urgent);
+  }
+  .av-card-heading .av-state { color:var(--nm-attention); }
+  .incident[data-severity=critical] .av-state { color:var(--nm-urgent); }
+  .incident[data-severity=info] .av-state { color:var(--nm-info); }
+  .incident .av-state-read { color:#506157; }
+  .incident .av-status-dot { background:currentColor; }
+  .incident[data-severity=warning] .av-status-dot { border-radius:2px; }
+  .incident[data-severity=critical] .av-status-dot { border-radius:1px; transform:rotate(45deg); }
+  .alert-center .incident { box-shadow:var(--nm-low-shadow); }
+
+  .nav [aria-current=page] {
+    color:#133e2c; background:#e5eedb;
+    text-decoration:underline; text-decoration-color:#617d35;
+    text-decoration-thickness:2px; text-underline-offset:.23em;
+  }
+  .pos-categories button[aria-pressed=true], .tr-tabs button[aria-pressed=true],
+  .nm-feed .nm-selectors button[aria-pressed=true], .av-modes button[aria-pressed=true] {
+    color:#fff; background:var(--green); border-color:#174633;
+    box-shadow:inset 0 -3px 0 var(--lime);
+  }
+  .tr-range button[aria-pressed=true], button.tr-kpi[aria-pressed=true] {
+    box-shadow:inset 0 -3px 0 #a8bd55;
+  }
+  .pos-checkout button.primary, .pos-cash-form button.primary, .alert-center .av-actions button.primary,
+  #buyReview .br-order button.primary, .nm-feed .nm-btn--solid {
+    color:white; background:var(--green); border-color:#174633;
+    box-shadow:0 2px 3px #15382421,inset 0 1px 0 #ffffff20;
+  }
+  .pos-tile:not(:disabled), .metric { box-shadow:var(--nm-low-shadow); }
+  .pos-tile:disabled { border-style:dashed; box-shadow:none; }
+  .funds-main .metric, .product-overview .metric { box-shadow:none; }
+  .tr-dashboard .tc-delta.tc-up { background:#e2f0d9; color:#255a33; }
+  .tr-dashboard .tc-delta.tc-down { background:#f8e8da; color:#743c25; }
+
+  @media (hover:hover) {
+    :is(.pos-grid,.pos-categories,.tr-tabs,.av-modes,.view-tabs,.br-stepper) button:not(:disabled):hover {
+      border-color:#69896d;
+      box-shadow:var(--nm-low-shadow);
+    }
+    .pos-tile:not(:disabled):hover { background:#f4f8ed; }
+    :is(.pos-checkout,.av-actions,.br-order) button.primary:not(:disabled):hover,
+    .nm-feed .nm-btn--solid:hover { background:#103e2e; }
+  }
+  /* The light inner ring remains visible on a forest-green action or photo.
+     The outer ring distinguishes focus from selection on a pale surface. */
+  :is(#view,.nav,.mast,#workspaceBanner,#alert,dialog) :is(
+    button,a[href],input,select,textarea,summary,[tabindex="0"]
+  ):focus-visible, .skip:focus-visible {
+    outline:3px solid var(--nm-focus);
+    outline-offset:2px;
+    box-shadow:0 0 0 2px #fffdf2;
+  }
+  @media (forced-colors:active) {
+    :is(button,a,input,select,textarea,summary,[tabindex="0"]):focus-visible {
+      outline:3px solid Highlight !important; box-shadow:none !important;
+    }
+    [aria-pressed=true], [aria-current=page] { border-block-end:3px solid Highlight; }
+  }
+}
+
+@media (pointer: coarse) {
+  .mast .brand, .mast .alert-bell, .mast .settingsButton {
+    min-height: 48px;
+  }
+  .mast .alert-bell, .mast .settingsButton {
+    min-width: 48px;
+  }
+  .mast .language-picker {
+    /* The native select fills the inside of a one-pixel border. */
+    min-width: 50px;
+    height: 50px;
+  }
+  .nm-feed .nm-selectors button, .nm-feed .nm-why summary, .nm-feed .sf-cue,
+  .nm-feed .wx-toggle, .scopebar button, .practicebar .practice-shared-link {
+    min-height: 48px;
+  }
+  .nm-feed .nm-post-photo [data-save] {
+    min-width: 48px;
+    min-height: 48px;
+  }
+}
+@media (pointer: coarse) and (max-width: 620px) {
+  /* At large text sizes, move the controls onto a second row before breaking
+     the shop name midword. At ordinary sizes everything fits on one row. */
+  .mast .bar { flex-wrap: wrap; row-gap: 0; }
+  .mast .brand { min-width: min-content; }
+  .mast .brand span { overflow-wrap: normal; }
+  .mast .bar-tools { margin-inline-start: auto; }
+}

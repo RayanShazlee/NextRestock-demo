@@ -1,0 +1,9 @@
+qrcode-generator 2.0.4 by Kazuhiko Arase. MIT license, in qrcode-LICENSE.txt.
+qrcode-generator.js is the unmodified dist/qrcode.mjs ES module.
+https://www.npmjs.com/package/qrcode-generator/v/2.0.4
+Source archive SHA-512 (base64): mZSiP6RnbHl4xL2Ap5HfkjLnmxfKcPWpWe/c+5XxCuetEenqmNFf1FH/ftXPCtFG5/TDobjsjz6sSNL0Sr8Z9g==
+
+jsQR 1.4.0 by the jsQR authors. Apache License 2.0, in jsqr-LICENSE.txt.
+jsqr.js is the published dist/jsQR.js with its UMD wrapper changed to an ES module export. The QR decoding algorithm is unchanged.
+https://www.npmjs.com/package/jsqr/v/1.4.0
+Source archive SHA-512 (base64): dxLob7q65Xg2DvstYkRpkYtmKm2sPJ9oFhrhmudT1dZvNFFTlroai3AWSpLey/w5vMcLBXRgOJsbXpdN9HzU/A==

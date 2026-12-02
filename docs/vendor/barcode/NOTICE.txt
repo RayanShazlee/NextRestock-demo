@@ -1,0 +1,6 @@
+ZXing JS @zxing/library, version 0.21.3
+https://github.com/zxing-js/library
+https://registry.npmjs.org/@zxing/library/-/library-0.21.3.tgz
+Package SHA-512 (base64): hZHqFe2JyH/ZxviJZosZjV+2s6EDSY0O24R+FQmlWZBZXP9IqMo7S3nb3+2LBWxodJQkSurdQGnqE7KXqrYgow==
+zxing.js is the published umd/index.min.js with its module wrapper replaced by
+an ES module export. The full upstream license and notices are in LICENSE.txt.

@@ -1,0 +1,18 @@
+The offline edition includes Pyodide 0.27.7 (MPL 2.0), CPython 3.12.7,
+Emscripten 3.1.58, SQLite 3.39.0, OpenSSL 1.1.1w and tzdata 2024.1.
+License texts for Pyodide, CPython, Emscripten and OpenSSL are in licenses/.
+The tzdata wheel includes its licenses. SQLite's core is in the public domain.
+
+Pyodide source and build recipes: https://github.com/pyodide/pyodide/tree/0.27.7
+CPython source: https://github.com/python/cpython/tree/v3.12.7
+Emscripten source: https://github.com/emscripten-core/emscripten/tree/3.1.58
+OpenSSL source: https://github.com/openssl/openssl/tree/OpenSSL_1_1_1w
+SQLite source: https://sqlite.org/src/timeline?r=version-3.39.0
+SQLite public-domain dedication: https://sqlite.org/copyright.html
+Time zone distribution: https://pypi.org/project/tzdata/2024.1/
+
+The original Pyodide JavaScript, WebAssembly and archives are distributed
+unmodified. bundle-lock.json pins their checksums. From the source bundle,
+run python3 scripts/build_mobile_engine.py --vendor to restore the packaged
+files from the public release and rebuild the engine archive. For a normal
+offline rebuild after source edits, omit --vendor.

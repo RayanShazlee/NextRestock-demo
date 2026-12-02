@@ -1,0 +1,69 @@
+Photographs used on NextRestock product buttons
+
+The images below were resized and compressed for the offline app. Each retains the listed licence.
+
+pos-apple.jpg
+Red Apple.jpg by Abhijit Tembhekar from Mumbai, India
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Red_Apple.jpg
+
+pos-banana.jpg
+Banana-Single.jpg by Evan-Amos
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Banana-Single.jpg
+
+pos-coconut.jpg
+Coconut on white background.jpg by Filo gèn'
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Coconut_on_white_background.jpg
+
+pos-grapes.jpg
+Green grapes.jpg by nlitement
+CC BY-SA 3.0 · http://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Green_grapes.jpg
+
+pos-guava.jpg
+Guava fruit.jpg by Amada44
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Guava_fruit.jpg
+
+pos-kiwi.jpg
+Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg by Luc Viatour
+CC BY-SA 2.5 · https://creativecommons.org/licenses/by-sa/2.5
+https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg
+
+pos-lemon.jpg
+Lemon.jpg by André Karwath aka Aka
+CC BY-SA 2.5 · https://creativecommons.org/licenses/by-sa/2.5
+https://commons.wikimedia.org/wiki/File:Lemon.jpg
+
+pos-orange.jpg
+Orange-Fruit-Pieces.jpg by Evan-Amos
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg
+
+pos-papaya.jpg
+Papaya fruit.jpg by Fotokannan
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Papaya_fruit.jpg
+
+pos-pineapple.jpg
+Pineapple.jpg by Renee Comet (Photographer)
+Public domain
+https://commons.wikimedia.org/wiki/File:Pineapple.jpg
+
+pos-pomegranate.jpg
+Pomegranate fruit - whole and piece with arils.jpg by Ivar Leidus
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_-_whole_and_piece_with_arils.jpg
+
+pos-strawberry.jpg
+Strawberries.jpg by Brian Prechtel
+Public domain
+https://commons.wikimedia.org/wiki/File:Strawberries.jpg
+
+pos-watermelon.jpg
+Watermelon.jpg by USDA photo by Scott Bauer
+Public domain
+https://commons.wikimedia.org/wiki/File:Watermelon.jpg
+
